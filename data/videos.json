@@ -1,8 +1,15 @@
 {
-  "updated": "2026-11-24 23:42 UTC",
+  "updated": "2026-11-25 23:26 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "PCPUEUvqxA0",
+      "title": "[별별기자단 이종진] 배리어프리 대구 앞산 해넘이전망대",
+      "url": "https://www.youtube.com/watch?v=PCPUEUvqxA0",
+      "thumbnail": "https://img.youtube.com/vi/PCPUEUvqxA0/mqdefault.jpg",
+      "date": "2026-11-25"
+    },
     {
       "id": "jSDHbh1EfYE",
       "title": "[별별기자단 휴먼프레임] 우리는 기계가 아니다 — 전태일, 56년의 질문",
@@ -79,13 +86,6 @@
       "url": "https://www.youtube.com/watch?v=JwW79OYow60",
       "thumbnail": "https://img.youtube.com/vi/JwW79OYow60/mqdefault.jpg",
       "date": "2026-11-17"
-    },
-    {
-      "id": "vpF4EhZhTJ4",
-      "title": "[결정례] 인권사건파일 시즌2: 눈치보지 않고 아이를 키울 권리 | 육아휴직을 쓰면 동료들이 싫어한다?",
-      "url": "https://www.youtube.com/watch?v=vpF4EhZhTJ4",
-      "thumbnail": "https://img.youtube.com/vi/vpF4EhZhTJ4/mqdefault.jpg",
-      "date": "2026-11-14"
     }
   ]
 }
