@@ -1,8 +1,15 @@
 {
-  "updated": "2026-11-25 23:26 UTC",
+  "updated": "2026-11-26 23:25 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "rUXu7aeqvJs",
+      "title": "[별별기자단 결이솔] 훈맹정음 100주년, '보이지 않는 장벽'의 비밀",
+      "url": "https://www.youtube.com/watch?v=rUXu7aeqvJs",
+      "thumbnail": "https://img.youtube.com/vi/rUXu7aeqvJs/mqdefault.jpg",
+      "date": "2026-11-26"
+    },
     {
       "id": "PCPUEUvqxA0",
       "title": "[별별기자단 이종진] 배리어프리 대구 앞산 해넘이전망대",
@@ -78,13 +85,6 @@
       "title": "[Vlog] 국가인권위원회 제네바 출장기 쇼츠 2편",
       "url": "https://www.youtube.com/watch?v=xR2VUaJ5DxY",
       "thumbnail": "https://img.youtube.com/vi/xR2VUaJ5DxY/mqdefault.jpg",
-      "date": "2026-11-17"
-    },
-    {
-      "id": "JwW79OYow60",
-      "title": "[Vlog] 국가인권위원회 제네바 출장기 쇼츠 1편",
-      "url": "https://www.youtube.com/watch?v=JwW79OYow60",
-      "thumbnail": "https://img.youtube.com/vi/JwW79OYow60/mqdefault.jpg",
       "date": "2026-11-17"
     }
   ]
