@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-02 12:48 UTC",
+  "updated": "2026-12-03 16:59 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "o7d0G8xjaUc",
+      "title": "[🏆 숏폼 공모전 1등 선정작] 군인권보호관이란?",
+      "url": "https://www.youtube.com/watch?v=o7d0G8xjaUc",
+      "thumbnail": "https://img.youtube.com/vi/o7d0G8xjaUc/mqdefault.jpg",
+      "date": "2026-12-03"
+    },
     {
       "id": "pqSbLOdWqlg",
       "title": "[별별기자단 차준호] 매년 11월 19일은 아동학대 예방의 날",
@@ -78,13 +85,6 @@
       "title": "[Vlog] 국가인권위원회 제네바 출장기 쇼츠 4편",
       "url": "https://www.youtube.com/watch?v=dqD5a9AUoiM",
       "thumbnail": "https://img.youtube.com/vi/dqD5a9AUoiM/mqdefault.jpg",
-      "date": "2026-11-18"
-    },
-    {
-      "id": "2JmxrdcQOCk",
-      "title": "[Vlog] 국가인권위원회 제네바 출장기 쇼츠 3편",
-      "url": "https://www.youtube.com/watch?v=2JmxrdcQOCk",
-      "thumbnail": "https://img.youtube.com/vi/2JmxrdcQOCk/mqdefault.jpg",
       "date": "2026-11-18"
     }
   ]
