@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-09 01:05 UTC",
+  "updated": "2026-12-10 05:24 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "0tGCyXQuLLE",
+      "title": "2026 세계인권선언 78주년 인권의날 기념식",
+      "url": "https://www.youtube.com/watch?v=0tGCyXQuLLE",
+      "thumbnail": "https://img.youtube.com/vi/0tGCyXQuLLE/mqdefault.jpg",
+      "date": "2026-12-10"
+    },
     {
       "id": "V2qVUrCG_do",
       "title": "군인권보호관, 군인권을 위해 얼마나 움직였는지 감도안옴 👀",
@@ -79,13 +86,6 @@
       "url": "https://www.youtube.com/watch?v=ShqkoeegGxA",
       "thumbnail": "https://img.youtube.com/vi/ShqkoeegGxA/mqdefault.jpg",
       "date": "2026-11-20"
-    },
-    {
-      "id": "Qtf8K0uxFTU",
-      "title": "2026 인권공모전 포스터 수상작",
-      "url": "https://www.youtube.com/watch?v=Qtf8K0uxFTU",
-      "thumbnail": "https://img.youtube.com/vi/Qtf8K0uxFTU/mqdefault.jpg",
-      "date": "2026-11-19"
     }
   ]
 }
