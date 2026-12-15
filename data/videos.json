@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-14 05:23 UTC",
+  "updated": "2026-12-15 11:46 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "ve2x1HAa80E",
+      "title": "2026년 세계인권선언 78주년 인권의 날 기념 영상",
+      "url": "https://www.youtube.com/watch?v=ve2x1HAa80E",
+      "thumbnail": "https://img.youtube.com/vi/ve2x1HAa80E/mqdefault.jpg",
+      "date": "2026-12-14"
+    },
     {
       "id": "EVkBOFTfk_0",
       "title": "[별별기자단 이종진] 국가인권위원회_12월_대구인권주간",
@@ -79,13 +86,6 @@
       "url": "https://www.youtube.com/watch?v=iJY7V32qj8c",
       "thumbnail": "https://img.youtube.com/vi/iJY7V32qj8c/mqdefault.jpg",
       "date": "2026-11-23"
-    },
-    {
-      "id": "ShqkoeegGxA",
-      "title": "👤 인물소개 – 야누슈 코르착",
-      "url": "https://www.youtube.com/watch?v=ShqkoeegGxA",
-      "thumbnail": "https://img.youtube.com/vi/ShqkoeegGxA/mqdefault.jpg",
-      "date": "2026-11-20"
     }
   ]
 }
