@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-15 11:46 UTC",
+  "updated": "2026-12-16 22:27 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "yY_4Q8JjQqY",
+      "title": "[별별기자단 휴먼프레임] 한 평의 겨울 — 쪽방에도 주거권이 있습니다 | 별별기자단 12월",
+      "url": "https://www.youtube.com/watch?v=yY_4Q8JjQqY",
+      "thumbnail": "https://img.youtube.com/vi/yY_4Q8JjQqY/mqdefault.jpg",
+      "date": "2026-12-16"
+    },
     {
       "id": "ve2x1HAa80E",
       "title": "2026년 세계인권선언 78주년 인권의 날 기념 영상",
@@ -79,13 +86,6 @@
       "url": "https://www.youtube.com/watch?v=GWzFYs3P2KM",
       "thumbnail": "https://img.youtube.com/vi/GWzFYs3P2KM/mqdefault.jpg",
       "date": "2026-11-24"
-    },
-    {
-      "id": "iJY7V32qj8c",
-      "title": "[별별기자단 심재덕] 주의해야 하는 간접차별 예방법! 직접차별, 간접차별 차이점 핵심 요약!​",
-      "url": "https://www.youtube.com/watch?v=iJY7V32qj8c",
-      "thumbnail": "https://img.youtube.com/vi/iJY7V32qj8c/mqdefault.jpg",
-      "date": "2026-11-23"
     }
   ]
 }
