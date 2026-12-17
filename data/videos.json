@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-16 22:27 UTC",
+  "updated": "2026-12-17 19:29 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "A5yii7No53Q",
+      "title": "[별별기자단 결이솔] 무작정 갔다가 계단 보고 돌아오셨나요? 실패 없는 나들이 꿀팁",
+      "url": "https://www.youtube.com/watch?v=A5yii7No53Q",
+      "thumbnail": "https://img.youtube.com/vi/A5yii7No53Q/mqdefault.jpg",
+      "date": "2026-12-17"
+    },
     {
       "id": "yY_4Q8JjQqY",
       "title": "[별별기자단 휴먼프레임] 한 평의 겨울 — 쪽방에도 주거권이 있습니다 | 별별기자단 12월",
@@ -78,13 +85,6 @@
       "title": "[별별기자단 휴먼프레임] 우리는 기계가 아니다 — 전태일, 56년의 질문",
       "url": "https://www.youtube.com/watch?v=jSDHbh1EfYE",
       "thumbnail": "https://img.youtube.com/vi/jSDHbh1EfYE/mqdefault.jpg",
-      "date": "2026-11-24"
-    },
-    {
-      "id": "GWzFYs3P2KM",
-      "title": "[밈으로 보는 군인권보호관] 🚪조사관님들, 잠깐 문 좀 닫고 보시죠?",
-      "url": "https://www.youtube.com/watch?v=GWzFYs3P2KM",
-      "thumbnail": "https://img.youtube.com/vi/GWzFYs3P2KM/mqdefault.jpg",
       "date": "2026-11-24"
     }
   ]
