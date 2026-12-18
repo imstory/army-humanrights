@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-17 19:29 UTC",
+  "updated": "2026-12-18 19:25 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "IvhCinLVycs",
+      "title": "[별별기자단 심재덕] 아동학대를 예방할 수 있는 예외적 녹음의 역할",
+      "url": "https://www.youtube.com/watch?v=IvhCinLVycs",
+      "thumbnail": "https://img.youtube.com/vi/IvhCinLVycs/mqdefault.jpg",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "MXfv1cdVijQ",
+      "title": "👤 인물소개 – 엘리너 루스벨트",
+      "url": "https://www.youtube.com/watch?v=MXfv1cdVijQ",
+      "thumbnail": "https://img.youtube.com/vi/MXfv1cdVijQ/mqdefault.jpg",
+      "date": "2026-12-18"
+    },
     {
       "id": "A5yii7No53Q",
       "title": "[별별기자단 결이솔] 무작정 갔다가 계단 보고 돌아오셨나요? 실패 없는 나들이 꿀팁",
@@ -72,20 +86,6 @@
       "url": "https://www.youtube.com/watch?v=rUXu7aeqvJs",
       "thumbnail": "https://img.youtube.com/vi/rUXu7aeqvJs/mqdefault.jpg",
       "date": "2026-11-26"
-    },
-    {
-      "id": "PCPUEUvqxA0",
-      "title": "[별별기자단 이종진] 배리어프리 대구 앞산 해넘이전망대",
-      "url": "https://www.youtube.com/watch?v=PCPUEUvqxA0",
-      "thumbnail": "https://img.youtube.com/vi/PCPUEUvqxA0/mqdefault.jpg",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "jSDHbh1EfYE",
-      "title": "[별별기자단 휴먼프레임] 우리는 기계가 아니다 — 전태일, 56년의 질문",
-      "url": "https://www.youtube.com/watch?v=jSDHbh1EfYE",
-      "thumbnail": "https://img.youtube.com/vi/jSDHbh1EfYE/mqdefault.jpg",
-      "date": "2026-11-24"
     }
   ]
 }
