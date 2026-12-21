@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-20 18:58 UTC",
+  "updated": "2026-12-21 22:19 UTC",
   "channel": "https://www.youtube.com/@NHRCkr",
   "count": 12,
   "items": [
+    {
+      "id": "UmGdzZCpr6M",
+      "title": "[별별기자단 차준호] 우리가 기억해야 할 하루, 인권기념일",
+      "url": "https://www.youtube.com/watch?v=UmGdzZCpr6M",
+      "thumbnail": "https://img.youtube.com/vi/UmGdzZCpr6M/mqdefault.jpg",
+      "date": "2026-12-21"
+    },
     {
       "id": "IvhCinLVycs",
       "title": "[별별기자단 심재덕] 아동학대를 예방할 수 있는 예외적 녹음의 역할",
@@ -79,13 +86,6 @@
       "url": "https://www.youtube.com/watch?v=pqSbLOdWqlg",
       "thumbnail": "https://img.youtube.com/vi/pqSbLOdWqlg/mqdefault.jpg",
       "date": "2026-12-02"
-    },
-    {
-      "id": "rUXu7aeqvJs",
-      "title": "[별별기자단 결이솔] 훈맹정음 100주년, '보이지 않는 장벽'의 비밀",
-      "url": "https://www.youtube.com/watch?v=rUXu7aeqvJs",
-      "thumbnail": "https://img.youtube.com/vi/rUXu7aeqvJs/mqdefault.jpg",
-      "date": "2026-11-26"
     }
   ]
 }
